@@ -1,0 +1,21 @@
+{
+  "name": "nova-ui",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "NovaUi": {
+        "$path": "src"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "NovaDemo": {
+          "$path": "examples/Demo.luau"
+        }
+      }
+    }
+  }
+}
